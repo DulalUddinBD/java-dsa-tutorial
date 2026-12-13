@@ -86,12 +86,7 @@ Examples are drawn from everyday life — and from real software work such as ho
 
 ## Running the Code Examples
 
-Most examples are complete, runnable Java programs; shorter snippets are meant to be placed inside a `main` method. Save a complete example as `Main.java` (matching the class name used in the lesson), then:
-
-```bash
-javac Main.java
-java Main
-```
+Some examples are complete programs and some are short snippets that illustrate one idea. For a complete program, save it in a file named after the class containing main — for example, public class BubbleSort goes in BubbleSort.java, and public class Main goes in Main.java — then run javac BubbleSort.java and java BubbleSort (using your example's class name). For a short snippet, place it inside the main method of a small program, then compile and run it the same way.
 
 ## Author
 
