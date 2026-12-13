@@ -29,7 +29,7 @@ Examples are drawn from everyday life — and from real software work such as ho
 1. Read one lesson per day, in order — each day builds on the previous one.
 2. Type the code examples yourself instead of copy-pasting.
 3. Do the **Homework** at the end of each lesson before moving on.
-4. Try the **Mini Quiz** to check your understanding — answers are included.
+4. Try the **Mini Quiz** to check your understanding — most lessons include an answer key.
 
 ---
 
@@ -63,16 +63,30 @@ Examples are drawn from everyday life — and from real software work such as ho
 | 12 | [Sorting Algorithms](lessons/day-12-sorting-algorithms.md) | Bubble, Selection & Insertion Sort, comparing algorithms |
 | 13 | [Big O and Time Complexity](lessons/day-13-big-o-and-time-complexity.md) | O(1), O(log n), O(n), O(n²), analysing your own code |
 
+### Part 4 — Hashing, Patterns & Interview Problem Solving
+
+| Day | Lesson | What You'll Learn |
+|-----|--------|-------------------|
+| 14 | [HashMap and HashSet](lessons/day-14-hashmap-and-hashset.md) | Key–value storage, unique values, duplicate detection in O(n) |
+| 15 | [Collections Framework and Iterator](lessons/day-15-collections-framework-and-iterator.md) | `List` / `Set` / `Queue` / `Map`, `Iterator`, choosing the right collection |
+| 16 | [DSA Problem Solving](lessons/day-16-dsa-problem-solving.md) | Frequency counting, duplicate detection, Two Sum with HashMap |
+| 17 | [Two Pointers Technique](lessons/day-17-two-pointers-technique.md) | Opposite-ends and same-direction pointers, palindrome, remove duplicates |
+| 18 | [Sliding Window Technique](lessons/day-18-sliding-window-technique.md) | Fixed and variable windows, maximum subarray sum in O(n) |
+| 19 | [String DSA Problems](lessons/day-19-string-dsa-problems.md) | Immutability, reverse, anagram, character frequency |
+| 20 | [String DSA Interview Problems](lessons/day-20-string-dsa-interview-problems.md) | `StringBuilder`, Two Sum, longest substring without repeating characters |
+| 21 | [DSA Revision & Problem-Solving Practice](lessons/day-21-dsa-revision-and-problem-solving-practice.md) | Recognising patterns and choosing the right technique |
+| 22 | [Binary Search](lessons/day-22-binary-search.md) | Searching sorted arrays in O(log n), iterative and recursive versions |
+
 ### Coming Next
 
-- **Day 14:** HashMap & HashSet — finding duplicates efficiently
-- Trees, Graphs, and more interview problem solving
+- **Day 23:** Binary Search Interview Problems — first occurrence, last occurrence, and count of occurrences
+- Trees, Graphs, and more interview problem solving (Days 23–30)
 
 ---
 
 ## Running the Code Examples
 
-Each lesson's examples are complete, runnable Java programs. Save one as `Main.java` (matching the class name used in the lesson), then:
+Most examples are complete, runnable Java programs; shorter snippets are meant to be placed inside a `main` method. Save a complete example as `Main.java` (matching the class name used in the lesson), then:
 
 ```bash
 javac Main.java
