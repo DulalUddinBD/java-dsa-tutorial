@@ -289,8 +289,10 @@ Binary search needs about 10 steps for 1,000 sorted patient IDs. Approximately h
 
 You now have the core DSA fundamentals: basic data structures, recursion, sorting, and complexity analysis. The natural next steps are:
 
-- **HashMap & HashSet (Day 14 preview)** — the next lesson in this series covers `HashMap` and `HashSet` in Java, including how to find duplicate patient IDs efficiently in O(n) instead of O(n²).
+- **HashMap & HashSet** — the next lesson covers `HashMap` and `HashSet` in Java, including how to find duplicate patient IDs efficiently in O(n) instead of O(n²).
 - **Trees** — hierarchical data such as hospital department structures and file systems, plus traversals built on the recursion you learned on Day 11.
 - **Graphs** — networks of connected nodes, such as referral paths between hospitals and clinics, with breadth-first search (which uses a Queue — Day 10) and depth-first search (which uses a Stack / recursion).
+
+**Next:** [Day 14 → HashMap and HashSet](day-14-hashmap-and-hashset.md)
 
 Return to the course index: [Course README](../README.md)
