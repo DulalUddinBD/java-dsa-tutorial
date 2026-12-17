@@ -269,6 +269,8 @@ What is the first `mid` index? Which direction does the algorithm search next?
 
 You can now find *an* occurrence of a value in a sorted array. Real interview problems often ask for more precision when duplicates exist:
 
-- **Day 23 preview — Binary Search Interview Problems:** find the **first occurrence** and **last occurrence** of a target in a sorted array, and use them to **count the total number of occurrences** — all still in O(log n).
+- **Binary Search Interview Problems:** find the **first occurrence** and **last occurrence** of a target in a sorted array, and use them to **count the total number of occurrences** — all still in O(log n).
+
+**Next:** [Day 23 → Binary Search Interview Problems](day-23-binary-search-interview-problems.md)
 
 Return to the course index: [Course README](../README.md)
