@@ -77,10 +77,20 @@ Examples are drawn from everyday life — and from real software work such as ho
 | 21 | [DSA Revision & Problem-Solving Practice](lessons/day-21-dsa-revision-and-problem-solving-practice.md) | Recognising patterns and choosing the right technique |
 | 22 | [Binary Search](lessons/day-22-binary-search.md) | Searching sorted arrays in O(log n), iterative and recursive versions |
 
-### Coming Next
+### Part 5 — Trees, Heaps, Graphs & Advanced Problem Solving
 
-- **Day 23:** Binary Search Interview Problems — first occurrence, last occurrence, and count of occurrences
-- Trees, Graphs, and more interview problem solving (Days 23–30)
+| Day | Lesson | What You'll Learn |
+|-----|--------|-------------------|
+| 23 | [Binary Search Interview Problems](lessons/day-23-binary-search-interview-problems.md) | First and last occurrence, counting occurrences in O(log n) |
+| 24 | [Recursion and Backtracking](lessons/day-24-recursion-and-backtracking.md) | Choose–explore–unchoose, subsets, the backtracking pattern |
+| 25 | [Backtracking Interview Problems](lessons/day-25-backtracking-interview-problems.md) | Permutations, combination sum, pruning the search tree |
+| 26 | [Binary Trees](lessons/day-26-binary-trees.md) | Tree terminology, preorder / inorder / postorder traversals |
+| 27 | [Binary Search Tree](lessons/day-27-binary-search-tree.md) | BST insert, search and delete, sorted inorder traversal |
+| 28 | [AVL Tree](lessons/day-28-avl-tree.md) | Balanced trees, balance factor, LL / RR / LR / RL rotations |
+| 29 | [Heap Data Structure](lessons/day-29-heap-data-structure.md) | Min heap, max heap, `PriorityQueue`, Kth largest |
+| 30 | [Graph Data Structure](lessons/day-30-graph-data-structure.md) | Adjacency list, BFS with a queue, DFS with recursion |
+
+**The 30-day series is complete.** After Day 30, keep practising interview problems, revisit the topics you found hardest, and explore dynamic programming and system design basics next.
 
 ---
 
